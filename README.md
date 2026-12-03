@@ -10,6 +10,23 @@ idea you file is saved in your own browser. It installs as an app and works offl
 
 **Hosted at:** https://offport.github.io/headprint/
 
+## 📸 Screenshots
+
+A first visit: the composer on top, then the map of the three places. The page opens
+with thirteen sample ideas so the map is not empty; **Clear all** removes them and
+**Flush to samples** brings them back.
+
+![The map: Parking, the Bank with its accounts, and the Trash bin](screenshots/map.png)
+
+The dashboard counts what you filed, day by day and account by account.
+
+![Dashboard: totals, ideas per day and the bank accounts](screenshots/dashboard.png)
+
+Every idea sits in one list you can filter by place and sort; parked and recyclable
+ideas can be re-entered.
+
+<p><img src="screenshots/ideas.png" width="640" alt="The idea list with its filters, tags and re-enter buttons"> <img src="screenshots/phone.png" width="213" alt="HeadPrint at phone width"></p>
+
 ## 🗺️ The three places
 
 - **🏦 Bank** — ideas worth keeping, filed under the part of life they serve:
@@ -59,7 +76,7 @@ no secrets of any kind.
   browser profile can decode and read it. Treat it as private notes on your own
   device, not a locked vault. If you need real encryption, that is a future addition.
 - **🌐 The page is public, your data isn't.** The code is served from a public web
-  address (GitHub Pages), but it ships empty. What you type never leaves your browser,
+  address (GitHub Pages), but it ships with sample ideas only. What you type never leaves your browser,
   and nothing you enter is ever sent to GitHub or anyone else.
 - **🧹 You're in control.** **Export backup** saves your ideas as a JSON file;
   **Import backup** restores them. **Clear all** erases everything, as does clearing
