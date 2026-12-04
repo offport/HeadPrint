@@ -8,7 +8,7 @@ a home, your mind can stop carrying it.
 No account, no sign-in, no server. The page is just HTML, CSS and JavaScript; every
 idea you file is saved in your own browser. It installs as an app and works offline.
 
-**Hosted at:** https://offport.github.io/headprint/
+**Hosted at:** https://offport.github.io/HeadPrint/
 
 ## 📸 Screenshots
 
